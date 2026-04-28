@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Главная страница
+{% endblock %}
+
+{% block body %}
+<h1>Решение уравнений</h1>
+<p>Введите уравнение (без правой части, то есть всё уравнение должно быть равно нулю)</p>
+<b>Просьба!!!</b><p>Используйте переменную "x", поскольку пока не поддерживается возможность решения с несколькими переменными.</p>
+
+<form method="post">
+    <input type="text" name="formula" value="{{ formula }}" placeholder="Введите формулу">
+    <input type="text" name="x0" value="{{ x0 }}" placeholder="Введите начальное приближение">
+    <button type="submit">Решить</button>
+</form>
+
+<p>{{ result }}</p>
+{% endblock %}
+

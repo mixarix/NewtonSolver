@@ -1,0 +1,11 @@
+body{
+    padding: 20px;
+}
+
+.main-button {
+    background: red;
+    color: white;
+    padding: 10px, 16px;
+    border: none;
+    border-radius: 8 px;
+}
